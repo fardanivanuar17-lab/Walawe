@@ -1,0 +1,369 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 500px;
+    height: 100dvh;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    background: #18181f;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    background: #22222c;
+    border-bottom: 1px solid #33333d;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    background: #8055ee;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.header h2 {
+    font-size: 20px;
+}
+
+.header p {
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.welcome h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.messages {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px 0;
+}
+
+.message {
+    max-width: 80%;
+    padding: 12px 15px;
+    border-radius: 15px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.received {
+    background: #30303b;
+    align-self: flex-start;
+}
+
+.sent {
+    background: #8055ee;
+    align-self: flex-end;
+}
+
+.chat-form {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background: #22222c;
+    border-top: 1px solid #33333d;
+}
+
+.chat-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #444;
+    border-radius: 25px;
+    background: #30303b;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.chat-form button {
+    padding: 0 18px;
+    border: none;
+    border-radius: 25px;
+    background: #8055ee;
+    color: white;
+    font-weight: bold;
+}
+
+.chat-form button:active {
+    opacity: 0.7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+#authSection {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #101014;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    background: #18181f;
+    border-radius: 16px;
+    color: white;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    background: #22222c;
+    color: white;
+}
+
+.auth-card button {
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #8055ee;
+    color: white;
+}
+
+#chatList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#chatList button {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    background: #202020;
+    color: white;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#chatList button:active {
+    background: #333;
+}
+
+.profile-photo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: inline-block;
+}
+
+
+/* =================================
+   WALAWE DARK MODERN MESSENGER
+================================= */
+
+:root {
+    --bg: #111318;
+    --panel: #1c2029;
+    --panel-light: #252a35;
+    --bubble-received: #292e39;
+    --bubble-sent: #5865db;
+    --text: #ffffff;
+    --muted: #aeb5c5;
+}
+
+/* Tampilan utama */
+.app {
+    background: var(--bg);
+    color: var(--text);
+    border-radius: 20px;
+    padding: 18px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px;
+    background: var(--panel);
+    border-radius: 16px;
+    margin-bottom: 18px;
+}
+
+/* Daftar chat */
+#chatList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#chatList button {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid #303644;
+    border-radius: 14px;
+    padding: 14px;
+    text-align: left;
+    width: 100%;
+}
+
+/* Area pesan */
+#messages {
+    background: var(--bg);
+    border-radius: 18px;
+    padding: 14px;
+    min-height: 280px;
+    max-height: 55vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Semua bubble pesan */
+.message {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    width: fit-content;
+    max-width: 85%;
+    padding: 11px 14px;
+    border-radius: 18px;
+    overflow-wrap: anywhere;
+    color: white;
+    background: var(--bubble-received);
+}
+
+/* Pesan sendiri */
+.message:has(button) {
+    align-self: flex-end;
+    background: var(--bubble-sent);
+    border-bottom-right-radius: 5px;
+}
+
+/* Pesan teman */
+.message:not(:has(button)) {
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+}
+
+/* Tombol hapus */
+.message button {
+    background: #414a70;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 9px;
+    font-size: 11px;
+}
+
+/* Kolom mengetik */
+#chatForm {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--panel-light);
+    border: 1px solid #343b4b;
+    border-radius: 30px;
+    padding: 8px 12px;
+    margin-top: 14px;
+}
+
+/* Input pesan */
+#messageInput {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    padding: 12px 5px;
+}
+
+/* Tombol kirim */
+#chatForm button {
+    background: var(--bubble-sent);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-weight: bold;
+}
+
+/* Tombol umum */
+.app button {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.app button:active {
+    transform: scale(0.96);
+}
+
+/* Input lainnya */
+.app input {
+    border-radius: 12px;
+}
+
+/* Foto profil */
+.profile-photo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #5865db;
+}

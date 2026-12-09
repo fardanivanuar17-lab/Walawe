@@ -1,0 +1,197 @@
+  
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WALAWE - Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="authSection">
+    <div class="auth-card">
+
+        <div id="loginSection">
+            <h2>Selamat Datang di Walawe</h2>
+            <p>Masuk untuk mulai mengobrol.</p>
+
+            <form id="loginForm">
+                <input
+                    id="loginEmail"
+                    type="email"
+                    placeholder="Email"
+                    required
+                >
+
+                <input
+                    id="loginPassword"
+                    type="password"
+                    placeholder="Password"
+                    required
+                >
+
+                <button type="submit">Masuk</button>
+            </form>
+
+            <p>Belum punya akun?
+                <button type="button" id="showRegister">
+                    Daftar
+                </button>
+            </p>
+        </div>
+
+        <div id="registerSection" hidden>
+            <h2>Buat Akun Walawe</h2>
+            <p>Daftar untuk mulai mengobrol.</p>
+
+            <form id="registerForm">
+
+                <input
+                    id="registerUsername"
+                    type="text"
+                    placeholder="Buat username"
+                    minlength="3"
+                    maxlength="20"
+                    required
+                >
+
+                <input
+                    id="registerEmail"
+                    type="email"
+                    placeholder="Email baru"
+                    required
+                >
+
+                <input
+                    id="registerPassword"
+                    type="password"
+                    placeholder="Password (minimal 6 karakter)"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit" id="registerButton">
+                    Buat Akun
+                </button>
+
+            </form>
+
+            <p>Sudah punya akun?
+                <button type="button" id="showLogin">
+                    Masuk
+                </button>
+            </p>
+        </div>
+
+        <p id="authMessage"></p>
+
+    </div>
+</section>
+
+<div class="app" id="chatApp" hidden>
+
+    <header class="header">
+
+        <button id="newChatButton" type="button">
+            Chat Baru
+        </button>
+
+        <button id="logoutButton" type="button">
+            Keluar
+        </button>
+
+    <div class="profile-area">
+      
+<div class="edit-profile">
+    <h3>Profil Saya</h3>
+
+    <input
+        type="text"
+        id="editUsername"
+        placeholder="Username baru"
+        maxlength="20"
+    >
+
+    <button type="button" id="saveProfileButton">
+        Simpan Profil
+    </button>
+
+    <p id="profileMessage"></p>
+</div>
+
+    <img 
+      id="profilePhoto" 
+      class="profile-photo" 
+      src="foto.jpg">
+      
+    <input
+        type="file"
+        id="profilePhotoInput"
+        accept="image/*"
+        hidden
+    >
+    </div>
+
+        <div>
+            <h2>WALAWE</h2>
+            <p>Connect with everyone</p>
+        </div>
+
+    </header>
+
+    <main class="chat-container">
+
+        <div class="welcome">
+            <h2>Selamat Datang di Walawe!</h2>
+            <p>Mulai percakapan bersama temanmu.</p>
+        </div>
+
+        <div id="newChatSection" hidden>
+            <h3>Mulai Percakapan</h3>
+
+            <input
+                id="friendUsername"
+                type="text"
+                placeholder="Masukkan username teman"
+            >
+
+            <button id="startChatButton" type="button">
+                Mulai Chat
+            </button>
+
+            <p id="chatStatus"></p>
+       </div>
+      
+      <h3>Daftar Percakapan</h3>
+<div id="chatList"></div>
+      
+<h3 id="activeChatName">Belum ada percakapan</h3>
+        <div class="messages" id="messages"></div>
+
+        <button id="clearChat" type="button">
+            Hapus Semua Pesan
+        </button>
+
+    </main>
+
+    <form id="chatForm" class="chat-form">
+
+        <input
+            type="text"
+            id="messageInput"
+            placeholder="Tulis pesan..."
+            autocomplete="off"
+            required
+        >
+
+        <button type="submit">Kirim</button>
+
+    </form>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

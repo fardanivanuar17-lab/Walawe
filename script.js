@@ -64,6 +64,15 @@ const logoutButton = document.getElementById("logoutButton");
 
 const chatForm = document.getElementById("chatForm");
 const messageInput = document.getElementById("messageInput");
+const cameraButton =
+    document.getElementById("cameraButton");
+
+const chatPhotoInput =
+    document.getElementById("chatPhotoInput");
+
+cameraButton.addEventListener("click", function() {
+    chatPhotoInput.click();
+});
 const messages = document.getElementById("messages");
 
 const chatList = document.getElementById("chatList");

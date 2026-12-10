@@ -265,14 +265,22 @@ body {
     background: var(--bg);
     border-radius: 18px;
     padding: 14px;
-    min-height: 280px;
+
+    height: 55vh;
+    min-height: 200px;
     max-height: 55vh;
-    overflow-y: auto;
+
+    overflow-y: scroll;
+    overflow-x: hidden;
+
     display: flex;
     flex-direction: column;
     gap: 12px;
-}
 
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-y;
+}
 /* Semua bubble pesan */
 .message {
     display: flex;
